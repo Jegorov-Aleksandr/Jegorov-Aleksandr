@@ -2,7 +2,7 @@
 
 Undergraduate Physics Student & Researcher
 
-Emai: egorov60178@gmail.com
+Email: egorov60178@gmail.com
 ORCID: 0009-0003-8477-3050
 
 ## About Me
@@ -17,12 +17,6 @@ mechanics and nuclear physics.
 - Fundamental Physics
 - Quantum Mechanics
 - Nuclear Physics
-
-## Selected Research
-
-- Neutron–Gamma Discrimination Using Conformal Prediction
-- Interference of Alternative Quantum Histories
-  in Sequential Spin Transitions
 
 ## Education
 
