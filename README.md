@@ -1,6 +1,7 @@
 # *Aleksandr Jegorov*
 
 Undergraduate Physics Student & Researcher
+
 Emai: egorov60178@gmail.com
 ORCID: 0009-0003-8477-3050
 
