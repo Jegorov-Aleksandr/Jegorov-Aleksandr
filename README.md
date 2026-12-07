@@ -1,6 +1,8 @@
 # *Aleksandr Jegorov*
 
 Undergraduate Physics Student & Researcher
+Emai: egorov60178@gmail.com
+ORCID: 0009-0003-8477-3050
 
 ## About Me
 
@@ -75,9 +77,6 @@ This project focuses on the automated digitisation of Raman spectra from graphic
 **My role:** Project originator and independent researcher
 
 ## Academic Documents
-
-<details>
-<summary>Education and academic records</summary>
 
 - [Academic Record](https://github.com/Jegorov-Aleksandr/academic-portfolio/blob/main/Academic-Performance-Record.pdf)
 - [Selected Physics and Mathematics Modules](https://github.com/Jegorov-Aleksandr/academic-portfolio/blob/main/Selected-Physics-and-Mathematics-Modules.pdf)
